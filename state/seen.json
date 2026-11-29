@@ -6622,6 +6622,14 @@
    "outcome": "skip",
    "score": 1,
    "marked": "2026-11-28T15:08:19.454Z"
+  },
+  "79d8f34074a5": {
+   "first": "2026-11-29T03:07:58.417Z",
+   "title": "ChatGPT plugin: Podcast Search and Transcription",
+   "source": "hn",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-11-29T03:07:58.417Z"
   }
  }
 }
