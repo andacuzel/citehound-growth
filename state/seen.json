@@ -6682,6 +6682,22 @@
    "outcome": "skip",
    "score": 1,
    "marked": "2026-11-30T06:08:55.900Z"
+  },
+  "0f0258eaea5a": {
+   "first": "2026-11-30T12:09:28.492Z",
+   "title": "Google’s New Documentation Shows How AI Search Ranks Web Pages via @sejournal, @martinibuster",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-11-30T12:09:28.492Z"
+  },
+  "ca83c9a9cbc5": {
+   "first": "2026-11-30T12:09:28.492Z",
+   "title": "I checked who reads my llms.txt. Almost nobody, and most of GPTBot wasn't GPTBot",
+   "source": "hn",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-11-30T12:09:28.492Z"
   }
  }
 }

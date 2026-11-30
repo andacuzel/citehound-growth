@@ -1,7 +1,12 @@
 {
- "757328e821a9": {
-  "title": "Show HN: FOSS identity-based sandbox platform on K8s that eliminates credentials",
-  "url": "https://news.ycombinator.com/item?id=50695759",
+ "0f0258eaea5a": {
+  "title": "Google’s New Documentation Shows How AI Search Ranks Web Pages via @sejournal, @martinibuster",
+  "url": "https://www.searchenginejournal.com/googles-new-documentation-shows-how-ai-search-ranks-web-pages/599343/",
+  "source": "sej"
+ },
+ "ca83c9a9cbc5": {
+  "title": "I checked who reads my llms.txt. Almost nobody, and most of GPTBot wasn't GPTBot",
+  "url": "https://news.ycombinator.com/item?id=50698042",
   "source": "hn"
  }
 }
