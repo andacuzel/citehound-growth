@@ -1,0 +1,20 @@
+{
+  "id": "20261130-f2c8031755eb",
+  "type": "social",
+  "pillar": "hot-takes",
+  "title": "AI impressions moved in 10 page tests, organic traffic did not",
+  "why": "Expected AI impressions to follow traffic; SearchPilot's 10 page tests (as summarized by Search Engine Journal, 30 Nov 2026) found impressions moved while organic traffic showed no clear change.",
+  "source_url": "https://www.searchenginejournal.com/google-ai-impressions-no-clear-traffic-change-searchpilot/599461/",
+  "score": 6,
+  "hot": false,
+  "drafts": [
+    {
+      "platform": "x",
+      "text": "In 10 SearchPilot page tests, Google AI impressions moved while organic traffic showed no clear change. Impressions are not traffic. Report them on separate lines, and do not read one as the other."
+    },
+    {
+      "platform": "linkedin_personal",
+      "text": "A SearchPilot study, summarized by Search Engine Journal on 30 November 2026, ran 10 page tests. In those tests, Google AI impressions moved, while organic traffic showed no clear change.\n\nI read that as a warning about the metric, not the feature. An impression says a page was shown. It does not say a visit followed, and it says nothing about whether a buyer read the page.\n\nIf you report AI search results to a client, keep two lines: impressions on one, sessions and conversions on the other. Do not let the first stand in for the second.\n\nMethod note: one vendor's 10 page tests, taken from the article's summary. I have not read the underlying data. Treat it as one source, not a trend."
+    }
+  ]
+}

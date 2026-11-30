@@ -6810,6 +6810,59 @@
    "outcome": "skip",
    "score": 2,
    "marked": "2026-11-30T15:09:47.809Z"
+  },
+  "c19ba55614dc": {
+   "first": "2026-11-30T18:08:03.719Z",
+   "title": "Daily Search Forum Recap: November 30, 2026",
+   "outcome": "duplicate-story"
+  },
+  "5a44b02271a7": {
+   "first": "2026-11-30T18:08:31.469Z",
+   "title": "Google Ads introduces $5 daily minimum for Demand Gen campaigns - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-11-30T18:08:31.469Z"
+  },
+  "9bec83f3a533": {
+   "first": "2026-11-30T18:08:31.469Z",
+   "title": "AI search traffic by industry: How does your site compare? - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-11-30T18:08:31.469Z"
+  },
+  "f73fe86d556c": {
+   "first": "2026-11-30T18:08:31.469Z",
+   "title": "Google Search Console sends out a survey about AI search features - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-11-30T18:08:31.469Z"
+  },
+  "b6e886bfff00": {
+   "first": "2026-11-30T18:08:31.469Z",
+   "title": "Google Search Console AI performance report to get click data - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-11-30T18:08:31.469Z"
+  },
+  "48e51f1da467": {
+   "first": "2026-11-30T18:08:31.469Z",
+   "title": "Google To Turn On PMax Image Extraction By Default Starting Dec. 4 via @sejournal, @MattGSouthern",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-11-30T18:08:31.469Z"
+  },
+  "48a401ac7083": {
+   "first": "2026-11-30T18:08:31.469Z",
+   "title": "AI at Work: Cloud or On-Device",
+   "source": "hn",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-11-30T18:08:31.469Z"
   }
  }
 }
