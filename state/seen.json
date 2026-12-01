@@ -6863,6 +6863,38 @@
    "outcome": "skip",
    "score": 1,
    "marked": "2026-11-30T18:08:31.469Z"
+  },
+  "24a198b17e16": {
+   "first": "2026-12-01T03:08:17.687Z",
+   "title": "Google Position 1 CTR fell 44% in 2026: Study - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-01T03:08:17.687Z"
+  },
+  "2b5043e205d5": {
+   "first": "2026-12-01T03:08:17.687Z",
+   "title": "Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled via @sejournal, @gregjarboe",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-01T03:08:17.687Z"
+  },
+  "084d63a2e31f": {
+   "first": "2026-12-01T03:08:17.687Z",
+   "title": "Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-01T03:08:17.687Z"
+  },
+  "f2c8031755eb": {
+   "first": "2026-12-01T03:08:17.687Z",
+   "title": "Google AI Impressions Moved With No Clear Traffic Change In 10 Tests via @sejournal, @MattGSouthern",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-01T03:08:17.687Z"
   }
  }
 }
