@@ -7095,6 +7095,46 @@
    "outcome": "skip",
    "score": 2,
    "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "f20c9cf83729": {
+   "first": "2026-12-01T18:08:26.476Z",
+   "title": "Google simplifies YouTube and Discover Feed ad requirements - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-01T18:08:26.476Z"
+  },
+  "acd136d27cf3": {
+   "first": "2026-12-01T18:08:26.476Z",
+   "title": "Google clarifies agency verification requirements for Google Partners - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-01T18:08:26.476Z"
+  },
+  "8637025f39d2": {
+   "first": "2026-12-01T18:08:26.476Z",
+   "title": "Digital PR Is Not Link Building – 6 Habits To Drop",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-01T18:08:26.476Z"
+  },
+  "dc74ae338c28": {
+   "first": "2026-12-01T18:08:26.476Z",
+   "title": "Daily Search Forum Recap: December 1, 2026",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-01T18:08:26.476Z"
+  },
+  "67d1a06270d7": {
+   "first": "2026-12-01T18:08:26.476Z",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "source": "openai",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-01T18:08:26.476Z"
   }
  }
 }
