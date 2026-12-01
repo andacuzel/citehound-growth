@@ -6919,6 +6919,182 @@
    "outcome": "skip",
    "score": 1,
    "marked": "2026-12-01T12:08:43.997Z"
+  },
+  "fc66760ad464": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
+   "source": "gsc",
+   "outcome": "card",
+   "score": 6,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "a735d4df88a7": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "How to be heard within the AI search conversation",
+   "source": "gsc",
+   "outcome": "card",
+   "score": 7,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "5b8cd385d9b9": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "How to automate SEO without losing your brand’s voice - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "9d65434dde50": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "How to write ads for AI Overviews - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "ca699113113b": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Search Profiles rolls out globally and gains insights analytics - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "d9f0c58b1cc3": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Search Console adds AI click data, query groups, impression share & more - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 6,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "34d9d3dfb86d": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "AI agents are expanding SEO’s role from discovery to purchase - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "41bdc104b164": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Search & Discover Favorites replaces preferred sources and follow - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "f760330089c5": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Be Careful What You Prompt For: The Risks Of AI-Driven SEO via @sejournal, @cshel",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "485ed99295a6": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Merges Preferred Sources & Discover Follows Into Favorites via @sejournal, @MattGSouthern",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "251d70f70a9f": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Search Console Now Shows Clicks From AI Overviews & AI Mode via @sejournal, @MattGSouthern",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 6,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "94ec9c290f14": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Conductor’s AJ Kieffer On The Cost Of Getting AI Adoption Wrong via @sejournal, @hethr_campbell",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "ee35f1ac8021": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Search Console Generative Al Click, Query & Impression Share Data",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 6,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "72d72815f278": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Search Console Cross Property Dashboard For Web, Social & Video",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "7475bf1f4ea3": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Search Profiles Goes Global With Insights",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "0cc27eaf6bc2": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Favorites Combines Preferred Sources & Follow Features",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "225932d13367": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Search Console Sends Out Google Publisher Pulse Survey",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "342adb73fea0": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Expands AI Mode Checkout From US To Include Australia & India",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "20655efc764f": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Search History Setting Lets You Opt Out Of AI Training",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "f75141276e9a": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "New Google Ads Featured Actions",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "1f848e26a4a3": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Ads Documents Agency & Third-Party Partner Verification Requirement",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-01T15:10:10.013Z"
+  },
+  "cad3abe4acde": {
+   "first": "2026-12-01T15:10:10.013Z",
+   "title": "Google Discover With Older Content Again",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-01T15:10:10.013Z"
   }
  }
 }

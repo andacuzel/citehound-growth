@@ -1,0 +1,26 @@
+{
+  "id": "20261201-fc66760ad464",
+  "type": "social",
+  "pillar": "hot-takes",
+  "title": "Search Console now reports clicks from AI Overviews and AI Mode",
+  "why": "Search Console now splits out clicks from AI features, but a click count cannot show whether an assistant names a brand.",
+  "source_url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+  "score": 6,
+  "hot": false,
+  "drafts": [
+    {
+      "platform": "x",
+      "text": "Search Console now reports clicks from AI Overviews and AI Mode (Google, 1 Dec 2026). Useful. But a click count is not a citation count. It does not show whether an assistant names your brand. Log the baseline now, and read it as one number from one engine."
+    },
+    {
+      "platform": "linkedin_personal",
+      "text": "Google added clicks from AI Overviews and AI Mode to Search Console on 1 Dec 2026. That is a click count. It is not a citation count.\n\nA click report shows visits that came through the AI feature. It does not show whether an assistant named your brand, cited your page or left you out.\n\nOur July 2026 State of AI Readiness sample scored 219 hand-picked homepages for readiness. It never measured whether an assistant names a brand, and that limit applies here too.\n\nMonday morning: export the AI click figure for the last 28 days before you change anything. Keep it as the baseline, labeled as clicks.\n\nMethod note: Search Engine Roundtable and Search Engine Journal coverage, plus Google's Search Central post, 1 Dec 2026. No sample of ours: this is a reporting change. Confidence: high that the report exists; low for any claim about AI answers."
+    }
+  ],
+  "sources_seen": [
+    "fc66760ad464",
+    "d9f0c58b1cc3",
+    "251d70f70a9f",
+    "ee35f1ac8021"
+  ]
+}
