@@ -7183,6 +7183,102 @@
    "outcome": "skip",
    "score": 3,
    "marked": "2026-12-02T12:08:43.827Z"
+  },
+  "f7fe7561b226": {
+   "first": "2026-12-02T15:09:53.293Z",
+   "title": "Google AI Mode & AI Overview Click Through Rates Aren't Bad For All",
+   "source": "ser",
+   "outcome": "card",
+   "score": 6,
+   "marked": "2026-12-02T15:09:53.294Z"
+  },
+  "61dc2570af20": {
+   "first": "2026-12-02T15:09:53.294Z",
+   "title": "The impact of blocking AI training bots - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-02T15:09:53.294Z"
+  },
+  "cfc7468ade23": {
+   "first": "2026-12-02T15:09:53.294Z",
+   "title": "How to adapt your PPC strategy for traditional search and AI Mode - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-02T15:09:53.294Z"
+  },
+  "7041c3c10486": {
+   "first": "2026-12-02T15:09:53.294Z",
+   "title": "3 Meta Ads challenges you can address with search data - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-02T15:09:53.294Z"
+  },
+  "748dc8d8f61f": {
+   "first": "2026-12-02T15:09:53.294Z",
+   "title": "Ease Off PPC Budgets After Cyber Monday – Then Hit The Gas Twice Before Christmas via @sejournal, @gregjarboe",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-02T15:09:53.294Z"
+  },
+  "73fa0c7ce365": {
+   "first": "2026-12-02T15:09:53.294Z",
+   "title": "JetOctopus MCP Gives AI What No Prompt Can: Your Real SEO Data via @sejournal, @JetOctopus",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-02T15:09:53.294Z"
+  },
+  "4cf31d2e3cb9": {
+   "first": "2026-12-02T15:09:53.294Z",
+   "title": "Find The Constraint Before You Spend More On Marketing",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-02T15:09:53.294Z"
+  },
+  "c0af3636def6": {
+   "first": "2026-12-02T15:09:53.294Z",
+   "title": "23 Years Covering The Search Industry",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-02T15:09:53.294Z"
+  },
+  "fea88fd4647e": {
+   "first": "2026-12-02T15:09:53.294Z",
+   "title": "Google AI Overviews For Brands & Its Reputation Management Concerns",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-02T15:09:53.294Z"
+  },
+  "bef9ec3a0289": {
+   "first": "2026-12-02T15:09:53.294Z",
+   "title": "Google Ads AI Disclosure Label: Ad Created Or Edited With AI",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-02T15:09:53.294Z"
+  },
+  "fb806e115c87": {
+   "first": "2026-12-02T15:09:53.294Z",
+   "title": "December 2026 Google Webmaster Report",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-02T15:09:53.294Z"
+  },
+  "3d872d602fdb": {
+   "first": "2026-12-02T15:09:53.294Z",
+   "title": "Bringing dots to more people in ChatGPT",
+   "source": "openai",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-02T15:09:53.294Z"
   }
  }
 }

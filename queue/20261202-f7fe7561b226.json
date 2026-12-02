@@ -1,0 +1,25 @@
+{
+ "id": "20261202-f7fe7561b226",
+ "type": "social",
+ "pillar": "hot-takes",
+ "title": "Google's first AI Mode and AI Overview CTR data ranges from 0.09% to 4.74%",
+ "why": "Expected: one click-through figure for AI features. Found: an early sample of 10-plus sites spans 0.09% to 4.74%, and the reporter notes the query mix drives it.",
+ "source_url": "https://www.seroundtable.com/google-ai-mode-ai-overview-ctr-42658.html",
+ "score": 6,
+ "hot": false,
+ "drafts": [
+  {
+   "platform": "x",
+   "text": "Search Console's first AI Mode and AI Overview click data (reporting began around 1 Dec 2026) shows 0.09% to 4.74% CTR across one 10-plus site sample. One benchmark will mislead you. Split branded and non-branded queries before you compare.",
+   "thread": [
+    "Mechanism: the sample's higher-volume sites tended to show lower AI CTR, and results depend on query type. Some queries were branded. Without query data, branded clicks cannot be separated from the rest.",
+    "Monday morning: export the query rows for the last 28 days and tag each query as branded or not. Do this before you compare any AI CTR to last quarter.",
+    "Limits: one reporter's sample of 10-plus sites, from the first days of the data, reported on 2 Dec 2026. Our own research measures readiness, not clicks, so we have no CTR figure to offer."
+   ]
+  },
+  {
+   "platform": "linkedin_personal",
+   "text": "Google started reporting AI Mode and AI Overview clicks in Search Console around 1 December. The first numbers are already spread wide. Search Engine Roundtable collected figures from 10-plus sites and found a weighted AI click-through rate of 0.15%. Individual sites ranged from 0.09% to 4.74%, and five of the ten were under 1%.\n\nRead that as a warning against a single benchmark. Higher-volume sites tended to show lower AI CTR, and the query mix changes the result. Some queries were branded, and without query data you cannot tell branded clicks from the rest.\n\nWhat I would do this week: export your query rows for the last 28 days and split branded from non-branded before you compare anything to last quarter.\n\nMethod note: one publication's sample of 10-plus sites, from the first days of the data, reported on 2 Dec 2026. It is not a random sample. Confidence: low."
+  }
+ ]
+}
