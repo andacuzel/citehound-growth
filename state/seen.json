@@ -7484,6 +7484,43 @@
    "outcome": "skip",
    "score": 1,
    "marked": "2026-12-03T15:09:51.464Z"
+  },
+  "b86026eb8ba6": {
+   "first": "2026-12-03T18:08:34.936Z",
+   "title": "Daily Search Forum Recap: December 3, 2026",
+   "outcome": "duplicate-story"
+  },
+  "b8db6ffac843": {
+   "first": "2026-12-03T18:08:40.371Z",
+   "title": "Google’s new AI search metrics: What they can (and can’t) tell you - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-03T18:08:40.371Z"
+  },
+  "b13ec16e8614": {
+   "first": "2026-12-03T18:08:40.371Z",
+   "title": "Google to temporarily remove Shopping ads in Italy - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-03T18:08:40.371Z"
+  },
+  "8bf0a503304e": {
+   "first": "2026-12-03T18:08:40.371Z",
+   "title": "Why Google Keeps Choosing A Different Canonical & When To Let It – Ask An SEO via @sejournal, @HelenPollitt1",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-03T18:08:40.371Z"
+  },
+  "97609b87d7a9": {
+   "first": "2026-12-03T18:08:40.371Z",
+   "title": "Show HN: DepthField Photo – a Mac photo editor that knows what you clicked",
+   "source": "hn",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-03T18:08:40.371Z"
   }
  }
 }
