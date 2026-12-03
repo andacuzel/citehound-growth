@@ -7340,6 +7340,38 @@
    "outcome": "skip",
    "score": 2,
    "marked": "2026-12-02T18:08:44.913Z"
+  },
+  "1bbf193cafad": {
+   "first": "2026-12-03T03:08:15.564Z",
+   "title": "AI Referrals Convert 72% Better Than Non-AI Traffic On Cyber Monday via @sejournal, @MattGSouthern",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-03T03:08:15.564Z"
+  },
+  "256312f90967": {
+   "first": "2026-12-03T03:08:15.564Z",
+   "title": "How Much Should You Spend Defending Your Brand In Google Ads? via @sejournal, @LisaRocksSEM",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-03T03:08:15.564Z"
+  },
+  "acf7f483d482": {
+   "first": "2026-12-03T03:08:15.564Z",
+   "title": "The demand for frontier intelligence",
+   "source": "openai",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-03T03:08:15.564Z"
+  },
+  "fe0fe63b5bbb": {
+   "first": "2026-12-03T03:08:15.564Z",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "source": "openai",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-03T03:08:15.564Z"
   }
  }
 }
