@@ -7388,6 +7388,102 @@
    "outcome": "skip",
    "score": 5,
    "marked": "2026-12-03T12:08:32.121Z"
+  },
+  "fcec290884fb": {
+   "first": "2026-12-03T15:09:51.464Z",
+   "title": "Google Corrects How Googlebot Interprets robots.txt Specs",
+   "source": "ser",
+   "outcome": "hot",
+   "score": 8,
+   "marked": "2026-12-03T15:09:51.464Z"
+  },
+  "3de3e39774e4": {
+   "first": "2026-12-03T15:09:51.464Z",
+   "title": "Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different via @sejournal, @DuaneForrester",
+   "source": "sej",
+   "outcome": "card",
+   "score": 7,
+   "marked": "2026-12-03T15:09:51.464Z"
+  },
+  "5edf058801fa": {
+   "first": "2026-12-03T15:09:51.464Z",
+   "title": "What AI Overviews mean for every stage of the paid search funnel - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-03T15:09:51.464Z"
+  },
+  "6923ff85d52c": {
+   "first": "2026-12-03T15:09:51.464Z",
+   "title": "Before you buy ChatGPT ads, fix what AI says about you - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-03T15:09:51.464Z"
+  },
+  "38591fa8c6d7": {
+   "first": "2026-12-03T15:09:51.464Z",
+   "title": "What does AI tell people about your business? - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-03T15:09:51.464Z"
+  },
+  "5d32d897e168": {
+   "first": "2026-12-03T15:09:51.464Z",
+   "title": "The Panda-Style Update Happened – Google Called It The November Core Update via @sejournal, @TaylorDanRW",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-03T15:09:51.464Z"
+  },
+  "e683d5639545": {
+   "first": "2026-12-03T15:09:51.464Z",
+   "title": "Google Hotel Center Updates Free Booking Link Impressions Reporting",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-03T15:09:51.464Z"
+  },
+  "b57a19ff6033": {
+   "first": "2026-12-03T15:09:51.464Z",
+   "title": "Google European Ecosystem Carousel Also Shows In AI Mode",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-03T15:09:51.464Z"
+  },
+  "2d26db084391": {
+   "first": "2026-12-03T15:09:51.464Z",
+   "title": "Google: Previous Spammy Domain History Can Be Problematic For A While",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-03T15:09:51.464Z"
+  },
+  "f9dd7a060757": {
+   "first": "2026-12-03T15:09:51.464Z",
+   "title": "Google AI Overviews With Follow Up Query Carousel",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-03T15:09:51.464Z"
+  },
+  "f5d2644ff2fb": {
+   "first": "2026-12-03T15:09:51.464Z",
+   "title": "Google Shopping Ads Being Removed From Italy On Dec. 16",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-03T15:09:51.464Z"
+  },
+  "3deb104ec62e": {
+   "first": "2026-12-03T15:09:51.464Z",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "source": "openai",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-03T15:09:51.464Z"
   }
  }
 }

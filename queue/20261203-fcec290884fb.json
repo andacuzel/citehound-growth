@@ -1,0 +1,25 @@
+{
+  "id": "20261203-fcec290884fb",
+  "type": "social",
+  "pillar": "field-notes",
+  "why": "Google says its crawler has not changed, but its robots.txt help page now describes 429 and 5xx differently from DNS failures, and our July sample had 43 of 278 homepages with no readable robots.txt.",
+  "title": "Google corrects its robots.txt error handling (3 Dec 2026)",
+  "score": 8,
+  "hot": true,
+  "source_url": "https://www.seroundtable.com/googlebot-interprets-robots-txt-specifications-42670.html",
+  "drafts": [
+    {
+      "platform": "x",
+      "text": "Google says its crawler has not changed. Its robots.txt help page now separates 429 and 5xx from DNS failures. Our July sample: 43 of 278 homepages had no robots.txt we could read. We did not split those 43 by status code.",
+      "thread": [
+        "What the page now says: a DNS or network failure on robots.txt generally stops crawling. A 5xx or 429 can fall back to a cached copy of the file.",
+        "Data: 219 scored homepages of 278 attempted. Hand-picked well-known sites in six categories, scanned 29 to 31 Jul 2026, one scan each. Readiness snapshot, not a random sample.",
+        "Monday morning: fetch your own /robots.txt and read the status code. Check it from a second network. A 200 or 404 is clear. A 5xx or 429 is the one to look at."
+      ]
+    },
+    {
+      "platform": "linkedin_personal",
+      "text": "Google updated its robots.txt help page this week. The change separates a 429 or 5xx response on robots.txt from a DNS failure. Google says its crawler behavior has not changed. The page now describes what it already did.\n\nWe had a number that bears on this. In our July scan of 278 hand-picked well-known homepages, 43 had a robots.txt we could not read. We did not split those 43 by status code, so I cannot say how many were 5xx or 429.\n\nThe Monday check is short. Fetch your own /robots.txt, look at the status code, and check it from a second network. A 200 or 404 is clear. Anything in the 5xx or 429 range is the one to look at.\n\nMethod note: 219 scored homepages of 278 attempted, hand-picked well-known sites in six categories, scanned 29 to 31 July 2026, one scan each. A readiness snapshot, not a random sample. News source: Search Engine Roundtable, 3 Dec 2026."
+    }
+  ]
+}

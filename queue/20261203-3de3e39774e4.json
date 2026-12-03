@@ -1,0 +1,20 @@
+{
+  "id": "20261203-3de3e39774e4",
+  "type": "social",
+  "pillar": "hot-takes",
+  "why": "Google, OpenAI and Microsoft each report a metric that counts a different event, so the three cannot be reconciled, and our 0 to 100 score is a readiness measure on a different scale.",
+  "title": "Google, OpenAI and Microsoft each report an AI answers metric (3 Dec 2026)",
+  "score": 7,
+  "hot": false,
+  "source_url": "https://www.searchenginejournal.com/google-openai-and-microsoft-now-report-ai-visibility-and-each-one-counts-something-different/599330/",
+  "drafts": [
+    {
+      "platform": "x",
+      "text": "Google, OpenAI and Microsoft each report a metric for how AI answers show their content. Search Console counts impressions. ChatGPT counts mentions. Bing counts citations. None converts into another. Our score measures readiness, not brand mentions."
+    },
+    {
+      "platform": "linkedin_personal",
+      "text": "Google, OpenAI and Microsoft now each report a number for how AI answers show their content. Each one counts a different event.\n\nSearch Console counts impressions: how often a link to your site was shown in AI Overviews and AI Mode. ChatGPT's Business Hub counts mentions, which are website references, and says a brand name alone does not count. Bing Webmaster Tools counts citations: pages shown as sources.\n\nThe three numbers will not agree, and no calculation turns one into another. Rename each metric by what it counts, and keep any ratio inside one platform and one time window.\n\nOur own score sits on a different scale. Citehound's 0 to 100 score measures readiness: whether crawlers can reach a site and whether its pages carry signals a model can read. It does not measure whether an assistant names a brand.\n\nMethod note: no new data here. This is a reading of the platforms' published definitions, as summarised by Search Engine Journal on 3 Dec 2026. We have not tested those counts ourselves."
+    }
+  ]
+}
