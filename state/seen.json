@@ -7521,6 +7521,78 @@
    "outcome": "skip",
    "score": 1,
    "marked": "2026-12-03T18:08:40.371Z"
+  },
+  "f57cd168ccb2": {
+   "first": "2026-12-04T03:07:59.686Z",
+   "title": "Google overhauls Shopping ads carousel in Europe - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-04T03:07:59.686Z"
+  },
+  "b8f115dc015e": {
+   "first": "2026-12-04T03:07:59.686Z",
+   "title": "Google’s UK AI Click Tag Is Already Showing Up In Shared Links via @sejournal, @MattGSouthern",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-04T03:07:59.686Z"
+  },
+  "5cfc40e7c532": {
+   "first": "2026-12-04T03:07:59.686Z",
+   "title": "Google’s Core Update Saw Blog Traffic Fall As Store Pages Gained via @sejournal, @MattGSouthern",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-04T03:07:59.686Z"
+  },
+  "f37942e48940": {
+   "first": "2026-12-04T03:07:59.686Z",
+   "title": "Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-04T03:07:59.686Z"
+  },
+  "8ff8b836380a": {
+   "first": "2026-12-04T03:07:59.686Z",
+   "title": "Google Aggregator & Supplier Features Can Show In AI Mode / AI Overviews",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-04T03:07:59.686Z"
+  },
+  "e49ad827be38": {
+   "first": "2026-12-04T03:07:59.686Z",
+   "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-04T03:07:59.686Z"
+  },
+  "80f6dce8cff8": {
+   "first": "2026-12-04T03:07:59.686Z",
+   "title": "Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-04T03:07:59.686Z"
+  },
+  "27546aab8780": {
+   "first": "2026-12-04T03:07:59.686Z",
+   "title": "Lost Followers With Google Search Profile Favorites Change - It's Migrating",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-04T03:07:59.686Z"
+  },
+  "702f3f34385b": {
+   "first": "2026-12-04T03:07:59.686Z",
+   "title": "How we measure alignment",
+   "source": "openai",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-04T03:07:59.686Z"
   }
  }
 }

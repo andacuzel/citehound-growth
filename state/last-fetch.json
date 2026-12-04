@@ -1,22 +1,47 @@
 {
- "b8db6ffac843": {
-  "title": "Google’s new AI search metrics: What they can (and can’t) tell you - Search Engine Land",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2Vqc0daVmxGMUlwS3lnWkNibUJaWXlVMGNZMUJfYzFYZlNNZXRiaHpWcmVHVmdMQlQwU2FRSEFDMGQySHZxWWpPRlpadVpzdHI1WXBKSGNHd3hBbjZGVmM3Z01RSTI5UlR6eVoxZExRWWFyNGROaUpLWERyYWI2RA?oc=5",
+ "f57cd168ccb2": {
+  "title": "Google overhauls Shopping ads carousel in Europe - Search Engine Land",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUp0bmVraHZDdVRsTTlKTXNtUjE2X0xkVHVxTnVIRl9xdHFrMEVwdHU3WHZOaFNVXzFZcVllM1g0WjhRMUctRlZfd2ZxNzBXSHExUVU3ZkdZQXZRNW5LN1UzbUZIRTNwTUVBckt1NDh0ZW50Tjlhb3pNa3V2Rkd4RTJad2ZBM3lubTBDNQ?oc=5",
   "source": "sel"
  },
- "b13ec16e8614": {
-  "title": "Google to temporarily remove Shopping ads in Italy - Search Engine Land",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMTFONFhWV1VhLWYwSXdUUGh3UkJjNlZqa3dmcGpLeUpBdjkzTHpDaGZXX1NBcVZuTWRzVWJCN21kUU12RUxqTlpaRjRxNGpvY0h0UTVZaDh5VFhCT3NheWk0eFg1TUVMNlZwdmRfVVdjb1M3U2dRVDNJM1JKZ0h3bE1TMkMxUWxBQjVVQjIwaw?oc=5",
-  "source": "sel"
- },
- "8bf0a503304e": {
-  "title": "Why Google Keeps Choosing A Different Canonical & When To Let It – Ask An SEO via @sejournal, @HelenPollitt1",
-  "url": "https://www.searchenginejournal.com/why-google-keeps-choosing-a-different-canonical-when-to-let-it-ask-an-seo/599275/",
+ "b8f115dc015e": {
+  "title": "Google’s UK AI Click Tag Is Already Showing Up In Shared Links via @sejournal, @MattGSouthern",
+  "url": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/",
   "source": "sej"
  },
- "97609b87d7a9": {
-  "title": "Show HN: DepthField Photo – a Mac photo editor that knows what you clicked",
-  "url": "https://news.ycombinator.com/item?id=50747466",
-  "source": "hn"
+ "5cfc40e7c532": {
+  "title": "Google’s Core Update Saw Blog Traffic Fall As Store Pages Gained via @sejournal, @MattGSouthern",
+  "url": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
+  "source": "sej"
+ },
+ "f37942e48940": {
+  "title": "Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic",
+  "url": "https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/",
+  "source": "sej"
+ },
+ "8ff8b836380a": {
+  "title": "Google Aggregator & Supplier Features Can Show In AI Mode / AI Overviews",
+  "url": "https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html",
+  "source": "ser"
+ },
+ "e49ad827be38": {
+  "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
+  "url": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
+  "source": "ser"
+ },
+ "80f6dce8cff8": {
+  "title": "Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel",
+  "url": "https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html",
+  "source": "ser"
+ },
+ "27546aab8780": {
+  "title": "Lost Followers With Google Search Profile Favorites Change - It's Migrating",
+  "url": "https://www.seroundtable.com/lost-followers-google-search-profile-favorites-42678.html",
+  "source": "ser"
+ },
+ "702f3f34385b": {
+  "title": "How we measure alignment",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "source": "openai"
  }
 }
