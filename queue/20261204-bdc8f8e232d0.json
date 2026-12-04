@@ -1,0 +1,25 @@
+{
+  "id": "20261204-bdc8f8e232d0",
+  "type": "social",
+  "pillar": "field-notes",
+  "title": "Google: schema feeds indexing, not AI Mode directly (4 Dec 2026)",
+  "why": "Google slides say AI Mode does not read raw JSON-LD at query time, while our July sample found content schema missing on 76.7% of homepages: the markup matters upstream of the answer.",
+  "source_url": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
+  "score": 7,
+  "hot": false,
+  "drafts": [
+    {
+      "platform": "x",
+      "text": "Slides from Search Central Live (4 Dec, shared on X): AI Mode does not read raw JSON-LD at query time. Markup feeds indexed entities first. Our July scan: 76.7% of 219 hand-picked homepages had no content schema. Upstream still counts.",
+      "thread": [
+        "The mechanism, as the slides draw it: schema.org markup is cleaned and filtered into indexed entities, and AI Overviews and AI Mode answer from those entities. Raw text extraction alone is shown failing at web scale.",
+        "Monday morning: open your homepage source and look for a content schema block. Check that it validates and that every name and date in it matches what the visible page says.",
+        "Method note: 76.7% is from our State of AI Readiness sample, 219 hand-picked well-known homepages, scanned 29 to 31 Jul 2026. It measures presence of markup, not whether markup changes an answer. The slide material is third-party photos, not a Google publication. Confidence: medium on the markup gap, low on the mechanism."
+      ]
+    },
+    {
+      "platform": "linkedin_personal",
+      "text": "Google's slides from Search Central Live on 4 Dec say AI Mode does not read raw JSON-LD at query time. Markup goes into indexed entities first, and the answers draw on those.\n\nWe have seen the markup gap in our own sample. In a July scan of 219 hand-picked well-known homepages, 76.7% had no content schema. That number is about presence, not effect. We did not test whether it changes an answer.\n\nWhat I take from the slides is narrower than the usual advice. Schema still matters, but it works upstream of the answer, so accuracy beats volume. A block that gets a price or a date wrong is worse than none.\n\nMethod note: 219 homepages, scanned 29 to 31 Jul 2026, chosen by hand. The slide material is third-party photos, not a Google publication. Confidence: medium on the markup gap, low on the mechanism."
+    }
+  ]
+}

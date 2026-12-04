@@ -7681,6 +7681,83 @@
    "outcome": "skip",
    "score": 2,
    "marked": "2026-12-04T15:08:32.853Z"
+  },
+  "197caa356a7e": {
+   "first": "2026-12-04T18:08:01.617Z",
+   "title": "Daily Search Forum Recap: December 4, 2026",
+   "outcome": "duplicate-story"
+  },
+  "bdc8f8e232d0": {
+   "first": "2026-12-04T18:08:44.333Z",
+   "title": "Google: Schema.org Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
+   "source": "sej",
+   "outcome": "card",
+   "score": 7,
+   "marked": "2026-12-04T18:08:44.333Z"
+  },
+  "b03a1e3a3690": {
+   "first": "2026-12-04T18:08:44.364Z",
+   "title": "Black Friday 2026: Google Shopping revenue falls 12% across European advertisers - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-04T18:08:44.364Z"
+  },
+  "3bca46fc76ca": {
+   "first": "2026-12-04T18:08:44.364Z",
+   "title": "Google AI Mode has a new navigational site feature - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-04T18:08:44.364Z"
+  },
+  "3c3850ba070c": {
+   "first": "2026-12-04T18:08:44.364Z",
+   "title": "3 PPC keyword themes for B2B demand generation - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-04T18:08:44.364Z"
+  },
+  "12a879d4fa77": {
+   "first": "2026-12-04T18:08:44.364Z",
+   "title": "When should you scale PPC campaigns? - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-04T18:08:44.364Z"
+  },
+  "125841e66fe8": {
+   "first": "2026-12-04T18:08:44.364Z",
+   "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-04T18:08:44.364Z"
+  },
+  "1ccf2eb22ea9": {
+   "first": "2026-12-04T18:08:44.364Z",
+   "title": "Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-04T18:08:44.364Z"
+  },
+  "0de4246ad4c9": {
+   "first": "2026-12-04T18:08:44.364Z",
+   "title": "New Google AI Mode Navigational Site Feature",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-04T18:08:44.364Z"
+  },
+  "446bf7c5ff79": {
+   "first": "2026-12-04T18:08:44.364Z",
+   "title": "Expanding AI access for California’s public servants",
+   "source": "openai",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-04T18:08:44.364Z"
   }
  }
 }
