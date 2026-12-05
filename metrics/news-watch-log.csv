@@ -236,3 +236,4 @@ time_utc,fetched_new,carded,hot,skipped,opportunities,failing_sources
 2026-12-05T06:07Z,0,0,0,0,0,pplx;r_seo;r_bigseo
 2026-12-05T09:08Z,0,0,0,0,0,pplx;r_seo;r_bigseo
 2026-12-05T12:08Z,0,0,0,0,0,pplx;r_seo;r_bigseo
+2026-12-05T15:08Z,1,0,0,1,0,pplx;r_seo;r_bigseo
