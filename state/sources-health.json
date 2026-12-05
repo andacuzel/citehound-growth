@@ -1,51 +1,51 @@
 {
  "sel": {
   "fails": 0,
-  "last_ok": "2026-12-04T18:07:40.380Z",
-  "last_count": 12
+  "last_ok": "2026-12-05T03:07:41.321Z",
+  "last_count": 14
  },
  "sej": {
   "fails": 0,
-  "last_ok": "2026-12-04T18:07:42.579Z",
+  "last_ok": "2026-12-05T03:07:43.520Z",
   "last_count": 20
  },
  "ser": {
   "fails": 0,
-  "last_ok": "2026-12-04T18:07:44.963Z",
+  "last_ok": "2026-12-05T03:07:45.886Z",
   "last_count": 15
  },
  "gsc": {
   "fails": 0,
-  "last_ok": "2026-12-04T18:07:47.375Z",
+  "last_ok": "2026-12-05T03:07:48.104Z",
   "last_count": 10
  },
  "openai": {
   "fails": 0,
-  "last_ok": "2026-12-04T18:07:49.583Z",
-  "last_count": 1445
+  "last_ok": "2026-12-05T03:07:50.278Z",
+  "last_count": 1446
  },
  "anthropic": {
   "fails": 0,
-  "last_ok": "2026-12-04T18:07:51.841Z",
+  "last_ok": "2026-12-05T03:07:52.607Z",
   "last_count": 23
  },
  "pplx": {
-  "fails": 231,
+  "fails": 232,
   "last_ok": "2026-10-26T14:42:46.673Z",
   "last_count": 0
  },
  "hn": {
   "fails": 0,
-  "last_ok": "2026-12-04T18:07:57.536Z",
+  "last_ok": "2026-12-05T03:07:57.972Z",
   "last_count": 0
  },
  "r_seo": {
-  "fails": 231,
+  "fails": 232,
   "last_ok": "2026-10-26T14:42:54.460Z",
   "last_count": 0
  },
  "r_bigseo": {
-  "fails": 234,
+  "fails": 235,
   "last_ok": "",
   "last_count": 0
  }

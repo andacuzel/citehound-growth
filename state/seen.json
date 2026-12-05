@@ -7758,6 +7758,30 @@
    "outcome": "skip",
    "score": 1,
    "marked": "2026-12-04T18:08:44.364Z"
+  },
+  "3782c18e3db1": {
+   "first": "2026-12-05T03:08:05.543Z",
+   "title": "Google AI clicks rise 1% as traditional search clicks fall 14%: Study - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-05T03:08:05.543Z"
+  },
+  "5c91a0ca65ac": {
+   "first": "2026-12-05T03:08:05.543Z",
+   "title": "Timo Dinkelman shares how a major Q4 PPC campaign never went live - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-05T03:08:05.543Z"
+  },
+  "2b325c4dbd56": {
+   "first": "2026-12-05T03:08:05.543Z",
+   "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-05T03:08:05.543Z"
   }
  }
 }
