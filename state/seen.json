@@ -7790,6 +7790,22 @@
    "outcome": "skip",
    "score": 5,
    "marked": "2026-12-05T15:08:04.996Z"
+  },
+  "6d0965afc4da": {
+   "first": "2026-12-05T18:07:59.620Z",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "source": "openai",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-05T18:07:59.620Z"
+  },
+  "ea90b789fa15": {
+   "first": "2026-12-05T18:07:59.620Z",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "source": "anthropic",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-05T18:07:59.620Z"
   }
  }
 }
