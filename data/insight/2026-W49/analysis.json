@@ -1,0 +1,363 @@
+{
+ "sample": {
+  "frame": 227,
+  "scored": 196,
+  "failed": 27,
+  "skipped_by_robots": 4,
+  "note": "Purposive sample found by web search, not random. Homepage only. One scan each. Scanned from a data-center address.",
+  "fail_kinds": {
+   "http-202": 14,
+   "timeout": 2,
+   "http_503": 5,
+   "http_404": 1,
+   "http_401": 1,
+   "http_403": 2,
+   "http-403": 1,
+   "network": 1
+  },
+  "waf_suspect": 8
+ },
+ "by_segment": {
+  "saas": {
+   "n": 72,
+   "mean": 80.2,
+   "median": 82,
+   "p25": 72,
+   "p75": 87.3,
+   "confidence": "medium"
+  },
+  "agency": {
+   "n": 64,
+   "mean": 82.5,
+   "median": 83,
+   "p25": 78,
+   "p75": 93.3,
+   "confidence": "medium"
+  },
+  "prof": {
+   "n": 60,
+   "mean": 76.8,
+   "median": 78,
+   "p25": 69.8,
+   "p75": 83,
+   "confidence": "medium"
+  }
+ },
+ "segment_gaps": [
+  {
+   "a": "saas",
+   "b": "agency",
+   "diff": -2.3,
+   "ci95": [
+    -7,
+    2.7
+   ],
+   "excludes_zero": false,
+   "confidence": "low (effect<5 points)"
+  },
+  {
+   "a": "saas",
+   "b": "prof",
+   "diff": 3.4,
+   "ci95": [
+    -0.8,
+    7.7
+   ],
+   "excludes_zero": false,
+   "confidence": "low (effect<5 points)"
+  },
+  {
+   "a": "agency",
+   "b": "prof",
+   "diff": 5.7,
+   "ci95": [
+    0.6,
+    10.7
+   ],
+   "excludes_zero": true,
+   "confidence": "medium"
+  }
+ ],
+ "checks": [
+  {
+   "check": "AI crawler access",
+   "n": 196,
+   "fail_rate": 63.3,
+   "max_points": 26,
+   "mean_points_lost": 8.5
+  },
+  {
+   "check": "Content schema (Article, FAQ…)",
+   "n": 196,
+   "fail_rate": 53.6,
+   "max_points": 5,
+   "mean_points_lost": 2.7
+  },
+  {
+   "check": "llms.txt present",
+   "n": 196,
+   "fail_rate": 45.4,
+   "max_points": 4,
+   "mean_points_lost": 1.8
+  },
+  {
+   "check": "Organization / WebSite schema",
+   "n": 196,
+   "fail_rate": 23,
+   "max_points": 8,
+   "mean_points_lost": 1.8
+  },
+  {
+   "check": "Single H1 heading",
+   "n": 196,
+   "fail_rate": 19.4,
+   "max_points": 6,
+   "mean_points_lost": 1.2
+  },
+  {
+   "check": "Meta description",
+   "n": 196,
+   "fail_rate": 17.9,
+   "max_points": 4,
+   "mean_points_lost": 0.7
+  },
+  {
+   "check": "Author / about signals",
+   "n": 196,
+   "fail_rate": 9.2,
+   "max_points": 8,
+   "mean_points_lost": 0.7
+  },
+  {
+   "check": "Contact signals",
+   "n": 196,
+   "fail_rate": 7.1,
+   "max_points": 8,
+   "mean_points_lost": 0.6
+  },
+  {
+   "check": "Subheading structure (H2)",
+   "n": 196,
+   "fail_rate": 10.2,
+   "max_points": 5,
+   "mean_points_lost": 0.5
+  },
+  {
+   "check": "Page title",
+   "n": 196,
+   "fail_rate": 13.3,
+   "max_points": 3,
+   "mean_points_lost": 0.4
+  },
+  {
+   "check": "Structured data (JSON-LD)",
+   "n": 196,
+   "fail_rate": 14.8,
+   "max_points": 3,
+   "mean_points_lost": 0.4
+  },
+  {
+   "check": "Canonical tag",
+   "n": 196,
+   "fail_rate": 6.1,
+   "max_points": 4,
+   "mean_points_lost": 0.2
+  },
+  {
+   "check": "Open Graph tags",
+   "n": 196,
+   "fail_rate": 8.2,
+   "max_points": 3,
+   "mean_points_lost": 0.2
+  },
+  {
+   "check": "Sitemap declared",
+   "n": 196,
+   "fail_rate": 1.5,
+   "max_points": 6,
+   "mean_points_lost": 0.1
+  },
+  {
+   "check": "html lang attribute",
+   "n": 196,
+   "fail_rate": 4.1,
+   "max_points": 3,
+   "mean_points_lost": 0.1
+  },
+  {
+   "check": "robots.txt present",
+   "n": 196,
+   "fail_rate": 0.5,
+   "max_points": 4,
+   "mean_points_lost": 0
+  }
+ ],
+ "single_fix_moving_scores_most": {
+  "check": "AI crawler access",
+  "mean_points_lost": 8.5,
+  "fail_rate": 63.3,
+  "note": "mean points lost per scored site; the biggest bucket, not a promise of what fixing it changes outside the score"
+ },
+ "top5": {
+  "n_top": 10,
+  "min_score_in_top": 100,
+  "confidence": "medium",
+  "shared": [
+   {
+    "check": "AI crawler access",
+    "top_pass": 100,
+    "rest_pass": 33.3,
+    "lift": 66.7
+   },
+   {
+    "check": "Content schema (Article, FAQ…)",
+    "top_pass": 100,
+    "rest_pass": 43.5,
+    "lift": 56.5
+   },
+   {
+    "check": "llms.txt present",
+    "top_pass": 100,
+    "rest_pass": 52.2,
+    "lift": 47.8
+   },
+   {
+    "check": "Organization / WebSite schema",
+    "top_pass": 100,
+    "rest_pass": 75.8,
+    "lift": 24.2
+   },
+   {
+    "check": "Single H1 heading",
+    "top_pass": 100,
+    "rest_pass": 79.6,
+    "lift": 20.4
+   },
+   {
+    "check": "Meta description",
+    "top_pass": 100,
+    "rest_pass": 81.2,
+    "lift": 18.8
+   }
+  ]
+ },
+ "pillar_correlations": {
+  "discover_vs_tech": 0.18899999999999997,
+  "discover_vs_trust": 0.11900000000000001,
+  "tech_vs_trust": 0.597,
+  "n": 196,
+  "note": "Pearson r; |r| < 0.3 is weak. Correlation in a purposive sample, not cause."
+ },
+ "access_by_platform": [
+  {
+   "group": "wordpress",
+   "n": 77,
+   "share_blocking_any_ai_bot": 2.6,
+   "share_open_all_10": 31.2,
+   "mean_score": 82.9
+  },
+  {
+   "group": "unknown",
+   "n": 57,
+   "share_blocking_any_ai_bot": 5.3,
+   "share_open_all_10": 31.6,
+   "mean_score": 75.1
+  },
+  {
+   "group": "nextjs",
+   "n": 22,
+   "share_blocking_any_ai_bot": 4.5,
+   "share_open_all_10": 31.8,
+   "mean_score": 83.9
+  },
+  {
+   "group": "webflow",
+   "n": 13,
+   "share_blocking_any_ai_bot": 23.1,
+   "share_open_all_10": 46.2,
+   "mean_score": 76.4
+  },
+  {
+   "group": "hubspot-cms",
+   "n": 8,
+   "share_blocking_any_ai_bot": 12.5,
+   "share_open_all_10": 25,
+   "mean_score": 82.5
+  },
+  {
+   "group": "astro",
+   "n": 6,
+   "share_blocking_any_ai_bot": 16.7,
+   "share_open_all_10": 83.3,
+   "mean_score": 86.8
+  },
+  {
+   "group": "wix",
+   "n": 6,
+   "share_blocking_any_ai_bot": 0,
+   "share_open_all_10": 0,
+   "mean_score": 73.5
+  }
+ ],
+ "access_by_cdn": [
+  {
+   "group": "cloudflare",
+   "n": 97,
+   "share_blocking_any_ai_bot": 9.3,
+   "share_open_all_10": 28.9,
+   "mean_score": 78.8
+  },
+  {
+   "group": "other",
+   "n": 66,
+   "share_blocking_any_ai_bot": 0,
+   "share_open_all_10": 31.8,
+   "mean_score": 80.5
+  },
+  {
+   "group": "vercel",
+   "n": 17,
+   "share_blocking_any_ai_bot": 5.9,
+   "share_open_all_10": 29.4,
+   "mean_score": 84.1
+  },
+  {
+   "group": "cloudfront",
+   "n": 9,
+   "share_blocking_any_ai_bot": 11.1,
+   "share_open_all_10": 44.4,
+   "mean_score": 76.6
+  },
+  {
+   "group": "netlify",
+   "n": 7,
+   "share_blocking_any_ai_bot": 0,
+   "share_open_all_10": 71.4,
+   "mean_score": 83.7
+  }
+ ],
+ "blocking": {
+  "n_blocking_any": 11,
+  "share": 5.6,
+  "cloudflare_managed_robots": 4,
+  "with_content_signal": 23,
+  "blocking_with_cf_managed": 3,
+  "no_ai_specific_rule_but_blocked": 0,
+  "note": "no_ai_specific_rule_but_blocked means a wildcard or default rule does the blocking: possibly unintended",
+  "crawlers": {
+   "Bytespider": 11,
+   "GPTBot": 9,
+   "ClaudeBot": 7,
+   "anthropic-ai": 7,
+   "Google-Extended": 7,
+   "CCBot": 9,
+   "PerplexityBot": 1,
+   "Perplexity-User": 1
+  }
+ },
+ "robots_state": {
+  "present": 193,
+  "served_html": 15,
+  "no_sitemap_line": 10
+ }
+}
