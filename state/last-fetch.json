@@ -1,12 +1,7 @@
 {
- "6d0965afc4da": {
-  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-  "source": "openai"
- },
- "ea90b789fa15": {
-  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-  "source": "anthropic"
+ "f33c9169187c": {
+  "title": "Checking if \"GPTBot\" and \"ClaudeBot\" requests come from OpenAI and Anthropic",
+  "url": "https://news.ycombinator.com/item?id=50780460",
+  "source": "hn"
  }
 }
