@@ -7875,6 +7875,94 @@
    "outcome": "skip",
    "score": 5,
    "marked": "2026-12-07T12:08:16.011Z"
+  },
+  "513ab259cf8c": {
+   "first": "2026-12-07T15:08:17.348Z",
+   "title": "YouTube creative: Which best practices hold up? - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-07T15:08:17.348Z"
+  },
+  "cfca70ad9955": {
+   "first": "2026-12-07T15:08:17.348Z",
+   "title": "How to build a content distribution strategy in 2026 - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-07T15:08:17.348Z"
+  },
+  "9ac4dce939a8": {
+   "first": "2026-12-07T15:08:17.348Z",
+   "title": "How to holiday-proof your ad accounts - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-07T15:08:17.348Z"
+  },
+  "deb0afb4be84": {
+   "first": "2026-12-07T15:08:17.348Z",
+   "title": "39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds via @sejournal, @gregjarboe",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-07T15:08:17.348Z"
+  },
+  "a4689db45a1c": {
+   "first": "2026-12-07T15:08:17.348Z",
+   "title": "The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-07T15:08:17.348Z"
+  },
+  "1a2a2ef0b1b0": {
+   "first": "2026-12-07T15:08:17.348Z",
+   "title": "Google Discover Combats AI Slop & Eligibility Gate",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-07T15:08:17.348Z"
+  },
+  "8a2abc3f53b4": {
+   "first": "2026-12-07T15:08:17.348Z",
+   "title": "Google Ads Are Coming To Gemini Suggests Google Job Posting",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-07T15:08:17.348Z"
+  },
+  "41a95597847c": {
+   "first": "2026-12-07T15:08:17.348Z",
+   "title": "OpenAI Tests More Visual ChatGPT Ads With Call-To-Action",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-07T15:08:17.348Z"
+  },
+  "4055ccf1a144": {
+   "first": "2026-12-07T15:08:17.348Z",
+   "title": "Google Ads Excluded Products Filter",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-07T15:08:17.348Z"
+  },
+  "f1b80f6f3504": {
+   "first": "2026-12-07T15:08:17.348Z",
+   "title": "Google Updates Crawling Errors, Sitemaps, Multi-Regional/Lingual Sites",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-07T15:08:17.348Z"
+  },
+  "83e5537193f7": {
+   "first": "2026-12-07T15:08:17.348Z",
+   "title": "Google Added googsrc=ai-uk To UK Google Search AI Features On Dec 1",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-07T15:08:17.348Z"
   }
  }
 }
