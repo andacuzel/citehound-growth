@@ -7963,6 +7963,96 @@
    "outcome": "skip",
    "score": 5,
    "marked": "2026-12-07T15:08:17.348Z"
+  },
+  "312c2a22307a": {
+   "first": "2026-12-07T18:08:02.880Z",
+   "title": "- Search Engine Land",
+   "outcome": "duplicate-story"
+  },
+  "0c8e27c245ab": {
+   "first": "2026-12-07T18:08:02.880Z",
+   "title": "Daily Search Forum Recap: December 7, 2026",
+   "outcome": "duplicate-story"
+  },
+  "4feebd3a7cff": {
+   "first": "2026-12-07T18:08:25.190Z",
+   "title": "What Google’s new AI search click data reveals across 52 websites - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-07T18:08:25.190Z"
+  },
+  "0293ef969652": {
+   "first": "2026-12-07T18:08:25.190Z",
+   "title": "Google Search Console performance report decline in branded queries - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-07T18:08:25.190Z"
+  },
+  "7238c49bbf76": {
+   "first": "2026-12-07T18:08:25.190Z",
+   "title": "Google prepares to bring ads to the Gemini app - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-07T18:08:25.190Z"
+  },
+  "12e230edc974": {
+   "first": "2026-12-07T18:08:25.190Z",
+   "title": "ChatGPT Ads hits $3 billion annualized revenue run rate - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-07T18:08:25.190Z"
+  },
+  "0a1cbfb20af0": {
+   "first": "2026-12-07T18:08:25.190Z",
+   "title": "What should AI search do with products you can’t buy anymore? - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-07T18:08:25.190Z"
+  },
+  "b1e319bb932f": {
+   "first": "2026-12-07T18:08:25.190Z",
+   "title": "Original GEO tactics deliver smaller AI visibility gains in new study - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-07T18:08:25.190Z"
+  },
+  "95fb10a43966": {
+   "first": "2026-12-07T18:08:25.190Z",
+   "title": "More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150 via @sejournal, @slobodanmanic",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-07T18:08:25.190Z"
+  },
+  "6140844414e0": {
+   "first": "2026-12-07T18:08:25.190Z",
+   "title": "Before You Finalize Your 2027 Search Plan, Join Us [Free Event]",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-07T18:08:25.190Z"
+  },
+  "5d5e73c39888": {
+   "first": "2026-12-07T18:08:25.190Z",
+   "title": "Bing Search Hanukkah Dreidel Game",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-07T18:08:25.190Z"
+  },
+  "39ba75cbec7e": {
+   "first": "2026-12-07T18:08:25.190Z",
+   "title": "Report: $130 Billion Public Company Penalized By Google Search",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-07T18:08:25.190Z"
   }
  }
 }
