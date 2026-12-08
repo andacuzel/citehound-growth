@@ -8053,6 +8053,62 @@
    "outcome": "skip",
    "score": 3,
    "marked": "2026-12-07T18:08:25.190Z"
+  },
+  "be6a0697a7fe": {
+   "first": "2026-12-08T03:08:17.256Z",
+   "title": "AI answer ads forecast to double to $22.9 billion in 2027 - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-08T03:08:17.257Z"
+  },
+  "da705c0b81fd": {
+   "first": "2026-12-08T03:08:17.257Z",
+   "title": "Product lifecycle management Archives - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-08T03:08:17.257Z"
+  },
+  "84f4ac3b41c6": {
+   "first": "2026-12-08T03:08:17.257Z",
+   "title": "Google Ads To Pause Shopping Ads In Italy On December 16 via @sejournal, @brookeosmundson",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-08T03:08:17.257Z"
+  },
+  "c0301a1b444c": {
+   "first": "2026-12-08T03:08:17.257Z",
+   "title": "Forget Google Zero, The Real Threat Is Discover Zero",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-08T03:08:17.257Z"
+  },
+  "0f312a34daa1": {
+   "first": "2026-12-08T03:08:17.257Z",
+   "title": "Unified Pricing View In Google Merchant Center",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-08T03:08:17.257Z"
+  },
+  "89637822be74": {
+   "first": "2026-12-08T03:08:17.257Z",
+   "title": "Google Shares A Notification Over Blocking Googlebot With HTTP 403",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-08T03:08:17.257Z"
+  },
+  "2453455588ce": {
+   "first": "2026-12-08T03:08:17.257Z",
+   "title": "Google Search Console Precision Improvements In Branded Query Classification",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-08T03:08:17.257Z"
   }
  }
 }
