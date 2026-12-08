@@ -1,22 +1,57 @@
 {
- "f1d3174bb796": {
-  "title": "Why AI Overviews can surface your personal information, and how to stop it - Search Engine Land",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUZWREYzYnFES0hNNGEwM1huTzEtTEFTV2k2TWYwMkYybDlXUXNvMUcybFp0cEtRT3REZXdZdTZ2dVd5bW9BVXkwQnFack9JMDJyMDNDbUFpUHBpU2xyMjNvUW5pcFlrUUhfMlA1MzVPMFZoU1JlQ2xzOVI1TzlMTjVXVnd5bl9wSmkzek1RaXJHQnh0UVVZUWtSeHNISlV0RkZNclVIMVFiS1RNNHc?oc=5",
+ "6881273404dd": {
+  "title": "5 unexpected findings from a year of tracking AI answers - Search Engine Land",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeTBhWTRjTFV2d0hCVG12WDhEa0lFSGxZY0RKMzcwMGdjWTRmVGpTbUZGRWxpRElHM0J0S3BINkYyQkc4VF9WSDJ5UXFMbnc4NFlRRXdYTXlNTkhmU2x2RXRzMDB3d0Y1amxnQWdEZUVtMzh2X0FkeUVGbUZ5US1ydUN6eUFiUzA?oc=5",
   "source": "sel"
  },
- "60eefaa674fe": {
-  "title": "Google releases December 2026 spam update - Search Engine Land",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV2VoVnhERHJWZ2Z0c01VbFpPNDZPeWFvLVZ1cEstclVuVzZGM0VzODFLYkh5LTYzaUF4V01kYnN4bkNWT3NQNEJlM0x2M2tlaG96dDZOX0RiS3JYSmVkakZEbG9SRVVZbzdCeWdZRU1kZGxWdTJIUXJyeDNKRkxtbGxWOA?oc=5",
+ "cb87e3e67a73": {
+  "title": "How to set SEO priorities for SaaS, B2B services, and marketplaces - Search Engine Land",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGZzMUpfVUpVeTJodmpoZDhpVlhvTzBPbXdqUDB0ejBoZFlQRktrVWxhTm5McVpNdTlBOE1UdzVoTWRHUnZSYlhaY1BhUXFnMHdRUVFseEo3V0FONzFGbUIyTjVnSmZlRHFrN2NubVNPSWJ2cHFpOE1LVDc4Y3REU1plZzk3cC1C?oc=5",
   "source": "sel"
  },
- "b87aa26f2674": {
-  "title": "Google Announces December 2026 Spam Update via @sejournal, @martinibuster",
-  "url": "https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/",
+ "c91ccd1e6d5d": {
+  "title": "ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility via @sejournal, @krystal_taing",
+  "url": "https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/",
   "source": "sej"
  },
- "104fb6635538": {
-  "title": "Google Unleashed The December 2026 Spam Update",
-  "url": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html",
+ "b708659d4673": {
+  "title": "What Still Works For Brand Discovery As AI Changes Search – Tim Soulo On Being ‘Discoverable’ via @sejournal, @lorenbaker",
+  "url": "https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/",
+  "source": "sej"
+ },
+ "f96cb212dd2f": {
+  "title": "OpenAI ChatGPT Ads Enable Agent Chats Adds Chat Button To Ads",
+  "url": "https://www.seroundtable.com/openai-chatgpt-ads-enable-agent-chats-42703.html",
   "source": "ser"
+ },
+ "19a4ebb862e1": {
+  "title": "Google Ads Lets You Dismiss All Recommendations For Time Period",
+  "url": "https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html",
+  "source": "ser"
+ },
+ "1fa68388c191": {
+  "title": "Google AI Mode Gets Recipe Carousels For Unbranded Queries",
+  "url": "https://www.seroundtable.com/google-ai-mode-recipe-carousels-unbranded-queries-42694.html",
+  "source": "ser"
+ },
+ "01abb2048f97": {
+  "title": "Google News GAI Features: Story Previews, Audio Briefings & Multimedia",
+  "url": "https://www.seroundtable.com/google-news-gai-features-42691.html",
+  "source": "ser"
+ },
+ "e84e90a970c3": {
+  "title": "Google Ads Suggested Reporting Columns",
+  "url": "https://www.seroundtable.com/google-ads-suggested-columns-42693.html",
+  "source": "ser"
+ },
+ "383df296a234": {
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "url": "https://openai.com/index/millennium-expands-openai-access",
+  "source": "openai"
+ },
+ "6a0a605c5a94": {
+  "title": "Do AI bots read llms.txt, Markdown alternates, SKILL.md, or MCP?",
+  "url": "https://news.ycombinator.com/item?id=50807826",
+  "source": "hn"
  }
 }

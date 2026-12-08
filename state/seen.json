@@ -8141,6 +8141,94 @@
    "outcome": "skip",
    "score": 4,
    "marked": "2026-12-08T12:08:28.643Z"
+  },
+  "6a0a605c5a94": {
+   "first": "2026-12-08T15:08:32.792Z",
+   "title": "Do AI bots read llms.txt, Markdown alternates, SKILL.md, or MCP?",
+   "source": "hn",
+   "outcome": "opportunity",
+   "score": 5,
+   "marked": "2026-12-08T15:08:32.792Z"
+  },
+  "6881273404dd": {
+   "first": "2026-12-08T15:08:32.792Z",
+   "title": "5 unexpected findings from a year of tracking AI answers - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-08T15:08:32.792Z"
+  },
+  "c91ccd1e6d5d": {
+   "first": "2026-12-08T15:08:32.792Z",
+   "title": "ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility via @sejournal, @krystal_taing",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-08T15:08:32.792Z"
+  },
+  "1fa68388c191": {
+   "first": "2026-12-08T15:08:32.792Z",
+   "title": "Google AI Mode Gets Recipe Carousels For Unbranded Queries",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-08T15:08:32.792Z"
+  },
+  "cb87e3e67a73": {
+   "first": "2026-12-08T15:08:32.792Z",
+   "title": "How to set SEO priorities for SaaS, B2B services, and marketplaces - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-08T15:08:32.792Z"
+  },
+  "b708659d4673": {
+   "first": "2026-12-08T15:08:32.792Z",
+   "title": "What Still Works For Brand Discovery As AI Changes Search – Tim Soulo On Being ‘Discoverable’ via @sejournal, @lorenbaker",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-08T15:08:32.792Z"
+  },
+  "f96cb212dd2f": {
+   "first": "2026-12-08T15:08:32.792Z",
+   "title": "OpenAI ChatGPT Ads Enable Agent Chats Adds Chat Button To Ads",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-08T15:08:32.792Z"
+  },
+  "01abb2048f97": {
+   "first": "2026-12-08T15:08:32.792Z",
+   "title": "Google News GAI Features: Story Previews, Audio Briefings & Multimedia",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-08T15:08:32.792Z"
+  },
+  "383df296a234": {
+   "first": "2026-12-08T15:08:32.792Z",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "source": "openai",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-08T15:08:32.792Z"
+  },
+  "19a4ebb862e1": {
+   "first": "2026-12-08T15:08:32.792Z",
+   "title": "Google Ads Lets You Dismiss All Recommendations For Time Period",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-08T15:08:32.792Z"
+  },
+  "e84e90a970c3": {
+   "first": "2026-12-08T15:08:32.792Z",
+   "title": "Google Ads Suggested Reporting Columns",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 1,
+   "marked": "2026-12-08T15:08:32.792Z"
   }
  }
 }
