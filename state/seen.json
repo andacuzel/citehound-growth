@@ -8229,6 +8229,78 @@
    "outcome": "skip",
    "score": 1,
    "marked": "2026-12-08T15:08:32.792Z"
+  },
+  "90bb92e5aae7": {
+   "first": "2026-12-08T18:08:32.059Z",
+   "title": "Google Merchant Center introduces Unified Pricing View - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-08T18:08:32.059Z"
+  },
+  "bb71129efe09": {
+   "first": "2026-12-08T18:08:32.059Z",
+   "title": "Google clarifies how Italy’s Shopping ads suspension will impact PMax - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-08T18:08:32.059Z"
+  },
+  "0fb3efc1ee9e": {
+   "first": "2026-12-08T18:08:32.059Z",
+   "title": "Delete Request and Opt-out Platform Archives - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-08T18:08:32.059Z"
+  },
+  "e49800d3f037": {
+   "first": "2026-12-08T18:08:32.059Z",
+   "title": "Google releases new help documents for AI Brief - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-08T18:08:32.059Z"
+  },
+  "0c6e92232ad0": {
+   "first": "2026-12-08T18:08:32.059Z",
+   "title": "Windows 11 Archives - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-08T18:08:32.059Z"
+  },
+  "3c3b903d3b8e": {
+   "first": "2026-12-08T18:08:32.059Z",
+   "title": "Google Tag Manager launches geographic variables for web containers - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-08T18:08:32.059Z"
+  },
+  "fbf4b5b1a523": {
+   "first": "2026-12-08T18:08:32.059Z",
+   "title": "PPC monitoring: What AI should and shouldn’t do - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-08T18:08:32.059Z"
+  },
+  "c86076822987": {
+   "first": "2026-12-08T18:08:32.059Z",
+   "title": "The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-08T18:08:32.059Z"
+  },
+  "0d693da5f8cb": {
+   "first": "2026-12-08T18:08:32.059Z",
+   "title": "Google Ads Is Getting Nano Banana 3, Google’s New Image Model via @sejournal, @MattGSouthern",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-08T18:08:32.059Z"
   }
  }
 }
