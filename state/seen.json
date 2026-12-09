@@ -8301,6 +8301,59 @@
    "outcome": "skip",
    "score": 3,
    "marked": "2026-12-08T18:08:32.059Z"
+  },
+  "d33aea48f5b1": {
+   "first": "2026-12-09T03:08:02.600Z",
+   "title": "Daily Search Forum Recap: December 8, 2026",
+   "outcome": "duplicate-story"
+  },
+  "bd3e465cfce8": {
+   "first": "2026-12-09T03:08:09.148Z",
+   "title": "Prime local SEO tips and tricks that impact organic and AI search - Search Engine Land",
+   "source": "sel",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-09T03:08:09.148Z"
+  },
+  "d7927ee2b4a2": {
+   "first": "2026-12-09T03:08:09.148Z",
+   "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 4,
+   "marked": "2026-12-09T03:08:09.148Z"
+  },
+  "eed6b89bc5d0": {
+   "first": "2026-12-09T03:08:09.148Z",
+   "title": "How Did My 2026 SEO (AEO/GEO) Predictions Age? via @sejournal, @chrisgreenseo",
+   "source": "sej",
+   "outcome": "skip",
+   "score": 5,
+   "marked": "2026-12-09T03:08:09.148Z"
+  },
+  "b477014abc5e": {
+   "first": "2026-12-09T03:08:09.148Z",
+   "title": "Nick Fox: Google Is Reinventing Its Search Ads Experience",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 3,
+   "marked": "2026-12-09T03:08:09.148Z"
+  },
+  "5deb4e731079": {
+   "first": "2026-12-09T03:08:09.148Z",
+   "title": "Nano Banana 3 Powering Google Search, AI Mode & Google Lens",
+   "source": "ser",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-09T03:08:09.148Z"
+  },
+  "8e967e5ced16": {
+   "first": "2026-12-09T03:08:09.148Z",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "source": "openai",
+   "outcome": "skip",
+   "score": 2,
+   "marked": "2026-12-09T03:08:09.148Z"
   }
  }
 }
