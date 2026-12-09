@@ -99,12 +99,14 @@
     return card;
   }
 
-  function load(status) { return fetch('/api?r=cards&status=' + status, { credentials: 'same-origin' }).then(function (r) { return r.json(); }); }
+  function load(status) { return fetch('/api?r=cards&status=' + status, { credentials: 'same-origin' }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { j._status = r.status; return j; }); }); }
+  function unavailable(j) { if (!j.error) return false; view.appendChild(el('p', 'empty', j.message || 'Could not load. Try again later.')); return true; }
 
   function render() {
     view.textContent = '';
     if (tab === 'pending' || tab === 'approved') {
       load(tab).then(function (j) {
+        if (unavailable(j)) return;
         var cards = j.cards || [];
         document.getElementById('n-' + tab).textContent = cards.length ? '(' + cards.length + ')' : '';
         if (!cards.length) { view.appendChild(el('p', 'empty', tab === 'pending' ? 'Nothing waiting for a decision.' : 'Nothing approved and waiting to be posted.')); return; }
@@ -114,6 +116,7 @@
       counts();
     } else if (tab === 'history') {
       load('all').then(function (j) {
+        if (unavailable(j)) return;
         (j.cards || []).filter(function (c) { return ['done', 'rejected', 'edit_requested', 'superseded'].indexOf(c.status) >= 0; }).forEach(function (c) {
           var card = el('article', 'card'); card.appendChild(head(c)); card.appendChild(el('h2', '', c.title));
           if (c.reason || c.note) card.appendChild(el('p', 'why', [c.reason, c.note].filter(Boolean).join(': ')));
@@ -123,6 +126,7 @@
       });
     } else if (tab === 'brief') {
       api('brief').then(function (j) {
+        if (unavailable(j)) return;
         if (!j.brief) { view.appendChild(el('p', 'empty', 'No brief yet.')); return; }
         var card = el('article', 'card'); card.appendChild(el('h2', '', j.brief.subject)); card.appendChild(el('div', 'body', j.brief.text)); view.appendChild(card);
       });

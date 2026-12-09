@@ -65,7 +65,7 @@ async function handler(req, res, deps) {
       return send(res, 429, { error: 'slow down' });
     }
 
-    if (r === 'me') return send(res, 200, { ok: true, persistent: s.persistent, backend: s.backend });
+    if (r === 'me') return send(res, 200, { ok: true, persistent: s.persistent, backend: s.backend, ops: typeof s.ops === 'function' ? s.ops() : null });
 
     if (r === 'cards' && method === 'GET') return send(res, 200, { cards: await listCards(s, url.searchParams.get('status') || 'pending') });
 
@@ -163,6 +163,8 @@ async function handler(req, res, deps) {
 
     return send(res, 404, { error: 'not found' });
   } catch (e) {
+    // a paused or failing store (for example the Vercel Blob monthly limit): say so, so the inbox page and the routines can wait and retry
+    if (e && e.name === 'StoreUnavailable') return send(res, 503, { error: 'store_unavailable', message: 'The inbox storage is not reachable right now (the Vercel Blob store may be paused). Nothing was lost; try again later.' }, { 'Retry-After': '900' });
     return send(res, 500, { error: 'server error' });
   }
 }
